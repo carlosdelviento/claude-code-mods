@@ -1,5 +1,5 @@
 {
-  "name": "claude-code-mods",
+  "name": "carlos-mods",
   "description": "Claude Code mods and themes: lines above the prompt, guards, panes, games and Desktop themes.",
   "owner": {
     "name": "hamzafer"
@@ -46,7 +46,7 @@
     {
       "name": "context-bar",
       "description": "Your context window as a stacked bar above the prompt, a color per category, with token counts and the compaction point. /context-bar shows or hides it.",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "source": "./mods/context-bar",
       "category": "See what's happening",
       "tags": [
@@ -277,7 +277,7 @@
     {
       "name": "usage-meter",
       "description": "Your plan's 5-hour and 7-day usage as small bars above the prompt, with the reset countdown and the session's cost.",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "source": "./mods/usage-meter",
       "category": "See what's happening",
       "tags": [

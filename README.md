@@ -9,6 +9,8 @@
   <a href="https://github.com/hamzafer/claude-code-mods/actions/workflows/ci.yml"><img src="https://github.com/hamzafer/claude-code-mods/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a>
 </p>
 
+> **Fork** of [hamzafer/claude-code-mods](https://github.com/hamzafer/claude-code-mods) (MIT, © Hamza Zafar), published as the `carlos-mods` marketplace so it can sit next to the original without a name clash. Changes: the band mods fall back to `USERPROFILE` when `HOME` is unset, so the band order file is found on Windows (macOS and Linux behave as before); `usage-meter` and `context-bar` carry that fix as a new version.
+
 <a id="mission-control"></a>
 
 ![mission-control at 4x: two subagents and a logout feature landing across four files](images/mission-control.gif)
